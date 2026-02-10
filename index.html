@@ -1,129 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>gym project</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Project</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-     <!-- website -->
-<div id="site">
-    <nav>
-        <h2>Power Gym</h2>
-    
-    <div>
-        <a href="#Home">Home</a>
-        <a href="#About">About</a>
-        <a href="#Pricing">Pricing</a>
-        <a href="#Service">Service</a>
-        <a href="#Contact">Contact</a>
-        <button onclick="logout()">logout</button>
+
+<!-- LOGIN SECTION (MARKA HORE MUUQDA) -->
+<div id="loginsection" class="center">
+  <div class="login">
+    <h2>Power Gym Login</h2>
+
+    <input type="text" id="name" placeholder="magaca (ugu badnaan 11 xaraf)">
+    <input type="email" id="email" placeholder="email">
+    <input type="number" id="age" placeholder="age">
+    <input type="text" id="phone" placeholder="25261***">
+
+    <div class="password-box">
+      <input type="password" id="password" placeholder="password (8 xaraf+)">
+      <span onclick="togglePassword()">👁️</span>
     </div>
-    </nav>
-    <section id="Home" class="hero">
-        <h1> Kusoo Dhawoow Power Gym</h1>
-        <h2>waaku soo dhaweyneena si fiican</h2>
-        <p>meesha ugu fiican ee lagu dhiso jirkaga
-            iyo caafimaadkaga
-        </p>
-    </section>
-    <section id="About" class="card">
-        <div class="card">
-            <img src="https://t4.ftcdn.net/jpg/03/17/72/47/360_F_317724775_qHtWjnT8YbRdFNIuq5PWsSYypRhOmalS.jpg" 
-            alt="Power Gym">
-            <div>
-                
-        <h2>nagu saabsan</h2>
-        <p>Power Gym waa xarun jimicsi oo casri ah
-            oo bixisa tababar iyo <P></P> qalab tayo saro  leh .
-            waxaan kaa caawineynaa inaad gaarto himilooyinkaaga 
-            cafimad iyo jirdhis
-        </p>
-        </div>
-        </div>
-    </section>
-    <section id="Pricing" class="card">
-        <div class="card">
-            <h2> qiimaha xubanimada</h2>
-            <div id="Pricing" class="card">
-                <h3>Bil Kasto</h3>
-                <p class="card"> $40</p>
-                <ul>
-                    <li>helitaan ka dhmaan qalabka</li>
-                <li>Tababar joogto ah</li>
-                <li>la talin caafimaadkaga</li>
-                </ul>
-                <a href="#Contact" class="button ">kubiir</a>
-            </div>
-        </div>
-    </section>
-    <Section id="Service" class="card">
-        <div class="card">
-            <h2>Adeegyada </h2>
-            <div class="card">
-                <img src="https://img.freepik.com/free-photo/low-angle-view-unrecognizable-muscular-build-man-preparing-lifting-barbell-health-club_637285-2497.jpg"
-                 alt="Wieght trainer"/>
-                 <h3>Wieght trainer</h3>
-                 <p>tababar xoog leh oo lagu dhiso murqahaaga</p>
-            </div>
-            <div class="card">
-                <img src="https://media.istockphoto.com/id/1277242852/photo/holding-weight-and-sitting.jpg?s=612x612&w=0&k=20&c=3sy-VVhUYjABpNEMI2aoruXQuOVb__-AUR6BzOHoSJg="
-                 alt="yoga">
-                 <h3>Yoga & felixibilty </h3>
-                 <p>Fududee maskaxdaada adigoo samenaya Yoga</p>
-            </div>
-        </div>
 
+    <button onclick="login()">Login</button>
+    <p id="msg"></p>
+  </div>
+</div>
 
-            <!-- loginka -->
-     <div id="loginsection" class="center">
-        <div class="login">
-            <h2>Power Gym Login</h2>
-            <input type="text" id="name" placeholder="magaca(ugu badnaan 11 xaraf)">
-            <input type="email" id="email"
-            placeholder="email">
-            <input type="number" id="age"
-            placeholder="age">
-            <input type="text" id="phone"
-            placeholder="25261***">
-            <div class="password-box">
-                <input type="password" id="password"
-                placeholder="password(8xaraf+lambar)">
-                <span onclick="togglePassword()">👁️</span>
-            </div>
-            <button onclick="login()">login</button>
-            <p id="msg"></p>
+<!-- WEBSITE (QARSOON MARKA HORE) -->
+<div id="site" style="display:none;">
 
-        </div>
-     </div>
+  <nav>
+    <h2>Power Gym</h2>
+    <div>
+      <a href="#Home">Home</a>
+      <a href="#About">About</a>
+      <a href="#Pricing">Pricing</a>
+      <a href="#Service">Service</a>
+      <a href="#Contact">Contact</a>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </nav>
 
-    </Section>
-    <section id="Contact" class="card">
-        <h2>Nala soo xiriir </h2>
-        <input type="text" id="cname"
-        placeholder="magaca">
-        <input type="email" id="cemail" 
-        placeholder="email">
-        <textarea id="cmsg"
-        placeholder="fariintaada"></textarea>
-        <button onclick="sendmsg()">Dir</button>
-        <p id="Contactmsg"></p>
-    </section>
+  <section id="Home" class="hero">
+    <h1>Kusoo Dhawoow Power Gym</h1>
+    <h2>Waaku soo dhaweyneena si fiican</h2>
+    <p>Meesha ugu fiican ee lagu dhiso jirkaga iyo caafimaadkaga</p>
+  </section>
 
+  <section id="About" class="card">
+    <img src="https://t4.ftcdn.net/jpg/03/17/72/47/360_F_317724775_qHtWjnT8YbRdFNIuq5PWsSYypRhOmalS.jpg">
+    <h2>Nagu Saabsan</h2>
+    <p>
+      Power Gym waa xarun jimicsi casri ah oo bixisa qalab iyo tababar tayo sare leh.
+    </p>
+  </section>
+
+  <section id="Pricing" class="card">
+    <h2>Qiimaha Xubinnimada</h2>
+    <h3>Bil Kasta</h3>
+    <p>$40</p>
+    <ul>
+      <li>Helitaan dhammaan qalabka</li>
+      <li>Tababar joogto ah</li>
+      <li>La talin caafimaad</li>
+    </ul>
+  </section>
+
+  <section id="Service" class="card">
+    <h2>Adeegyada</h2>
+    <h3>Weight Trainer</h3>
+    <p>Tababar xoog leh oo murqo dhis ah</p>
+
+    <h3>Yoga & Flexibility</h3>
+    <p>Nasasho iyo dabacsanaan jirka</p>
+  </section>
+
+  <section id="Contact" class="card">
+    <h2>Nala Soo Xiriir</h2>
+    <input type="text" placeholder="magaca">
+    <input type="email" placeholder="email">
+    <textarea placeholder="fariintaada"></textarea>
+    <button onclick="sendmsg()">Dir</button>
+    <p id="Contactmsg"></p>
+  </section>
 
 </div>
 
-
-
-
-
-
-
-
-
-
 <script src="main.js"></script>
-
 </body>
 </html>
